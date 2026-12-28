@@ -1,3 +1,3 @@
-86629dde9683874ea8202118d1bfb802936da91b4f59b93231c21df62de3d898  Research-Routes-1.0.1-Trial.zip
-2e867f15dc3afb3fa6884b84474689eff797916f02c45fa50c81ebf6b16f9f21  Research-Routes-1.0.1-Windows-x64.exe
-3533c0fc96de526e1e5fb4bf57adfac368bc8c106d1524bf103e3fffe3c70e9e  Research-Routes-1.0.1-macOS-universal.dmg
+9aa0b308bca2ab80055144dec22690661ea3463e26d6261b375c83076d6fb74b  Tracory-1.0.1-Trial.zip
+3eb235256a90a3c517fa3db5bd8a388615f6b87df5be4fef3971901859506a00  Tracory-1.0.1-Windows-x64.exe
+e6d0dfcd2527ec8494a448741b6c6e33cfea9510e46aa3d89b27fbb983cb2f05  Tracory-1.0.1-macOS-universal.dmg

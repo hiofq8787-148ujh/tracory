@@ -205,6 +205,6 @@ export function settings(s) {
  <p class="quiet">${t('只读取已启用的插件。休眠或关闭后不会常驻扫描。', 'Only enabled plugins are read. No background service runs after quit.')}</p></div></div>
  ${section(t('本地文件与隐私', 'Local data & privacy'))}
  ${tip(t('资料摘要、步骤和项目设置保存在当前系统账号的应用数据目录。断开插件会清除它的资料缓存，已添加到路线的副本会保留。项目文件不含连接和令牌。', 'Notes, steps and settings stay in your local app data. Disconnecting removes cached items but keeps steps you added. Project files exclude connections and credentials.'), 'shield-check')}
- <div class="spread wrap sectionHead"><small>Research Routes · ${VERSION}</small><div class="row">${btn('help', 'circle-help', t('使用说明', 'Help'), 'border')}${btn('resetPrefs', 'rotate-ccw', t('恢复默认偏好', 'Reset preferences'), 'border')}</div></div>`
+ <div class="spread wrap sectionHead"><small>Tracory · ${VERSION}</small><div class="row">${btn('help', 'circle-help', t('使用说明', 'Help'), 'border')}${btn('resetPrefs', 'rotate-ccw', t('恢复默认偏好', 'Reset preferences'), 'border')}</div></div>`
   )
 }

@@ -10,19 +10,19 @@ SetDatablockOptimize on
 !include "WinVer.nsh"
 !include "x64.nsh"
 !include "FileFunc.nsh"
-!define NAME "Research Routes"
-!define EXE "Research Routes.exe"
-!define APPKEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\studio.researchroutes.desktop"
+!define NAME "Tracory"
+!define EXE "Tracory.exe"
+!define APPKEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\studio.tracory.desktop"
 !define RUNTIME "SOFTWARE\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}"
-!define DEST "$LOCALAPPDATA\Programs\Research Routes"
+!define DEST "$LOCALAPPDATA\Programs\Tracory"
 Name "${NAME}"
-OutFile "ResearchRoutes-x64.exe"
+OutFile "Tracory-x64.exe"
 InstallDir "${DEST}"
 VIProductVersion "${VERSION}.0"
 VIAddVersionKey "ProductName" "${NAME}"
 VIAddVersionKey "ProductVersion" "${VERSION}"
-VIAddVersionKey "FileDescription" "Research Routes Setup"
-VIAddVersionKey "LegalCopyright" "Research Routes"
+VIAddVersionKey "FileDescription" "Tracory Setup"
+VIAddVersionKey "LegalCopyright" "Tracory"
 VIAddVersionKey "FileVersion" "${VERSION}"
 !define MUI_ICON "icon.ico"
 !define MUI_UNICON "icon.ico"
@@ -39,7 +39,7 @@ VIAddVersionKey "FileVersion" "${VERSION}"
 !insertmacro MUI_LANGUAGE "SimpChinese"
 !insertmacro MUI_RESERVEFILE_LANGDLL
 
-LangString NeedsOS ${LANG_ENGLISH} "Research Routes requires Windows 10 or newer on an x64 PC."
+LangString NeedsOS ${LANG_ENGLISH} "Tracory requires Windows 10 or newer on an x64 PC."
 LangString NeedsOS ${LANG_SIMPCHINESE} "此安装包适用于运行 Windows 10 及以上版本的 x64 电脑。"
 LangString NeedsWV ${LANG_ENGLISH} "This app needs Microsoft Edge WebView2 Runtime. Download and install the runtime from Microsoft now? Internet access is required."
 LangString NeedsWV ${LANG_SIMPCHINESE} "本机缺少 WebView2。是否允许微软安装程序联网下载并安装运行环境？选择否将退出本次安装。"
@@ -47,8 +47,8 @@ LangString WVError ${LANG_ENGLISH} "The WebView2 Runtime is unavailable. Install
 LangString WVError ${LANG_SIMPCHINESE} "未检测到可用的 WebView2。请安装 Microsoft Edge WebView2 Evergreen Runtime 后重试。"
 LangString OtherFolder ${LANG_ENGLISH} "This folder already contains unrelated software. No files were changed."
 LangString OtherFolder ${LANG_SIMPCHINESE} "目标文件夹中已有其他软件。为保护已有文件，安装已取消。"
-LangString Busy ${LANG_ENGLISH} "Close Research Routes before continuing."
-LangString Busy ${LANG_SIMPCHINESE} "请先退出 Research Routes 再继续。"
+LangString Busy ${LANG_ENGLISH} "Close Tracory before continuing."
+LangString Busy ${LANG_SIMPCHINESE} "请先退出 Tracory 再继续。"
 
 Function .onInit
   !insertmacro MUI_LANGDLL_DISPLAY
@@ -89,7 +89,7 @@ Function RuntimeInstalled
   ${EndIf}
 FunctionEnd
 
-Section "Research Routes" SEC_MAIN
+Section "Tracory" SEC_MAIN
   StrCpy $INSTDIR "${DEST}"
   Call RuntimeInstalled
   ${If} $0 == ""
@@ -117,10 +117,10 @@ Section "Research Routes" SEC_MAIN
   File "Quick Start.txt"
   File "Third Party Notices.txt"
   WriteUninstaller "$INSTDIR\Uninstall.exe"
-  CreateShortCut "$SMPROGRAMS\Research Routes.lnk" "$INSTDIR\${EXE}"
+  CreateShortCut "$SMPROGRAMS\Tracory.lnk" "$INSTDIR\${EXE}"
   WriteRegStr HKCU "${APPKEY}" "DisplayName" "${NAME}"
   WriteRegStr HKCU "${APPKEY}" "DisplayVersion" "${VERSION}"
-  WriteRegStr HKCU "${APPKEY}" "Publisher" "Research Routes"
+  WriteRegStr HKCU "${APPKEY}" "Publisher" "Tracory"
   WriteRegStr HKCU "${APPKEY}" "InstallLocation" "$INSTDIR"
   WriteRegStr HKCU "${APPKEY}" "DisplayIcon" "$INSTDIR\${EXE}"
   WriteRegStr HKCU "${APPKEY}" "UninstallString" '"$INSTDIR\Uninstall.exe"'
@@ -150,7 +150,7 @@ Section "Uninstall"
     MessageBox MB_ICONEXCLAMATION|MB_RETRYCANCEL "$(Busy)" IDRETRY retry
     Abort
   removed:
-    Delete "$SMPROGRAMS\Research Routes.lnk"
+    Delete "$SMPROGRAMS\Tracory.lnk"
     Delete "$INSTDIR\WebView2Loader.dll"
     Delete "$INSTDIR\Quick Start.txt"
     Delete "$INSTDIR\Third Party Notices.txt"

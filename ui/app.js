@@ -148,9 +148,9 @@ function shell(content) {
   const crumb = p
     ? `<button data-act="projects">${icon('folder', 19)}<span class="cut">${esc(p.name)}</span>${icon('chevron-down', 14)}</button><span class="sep">/</span>
  ${key === 'map' ? `<button data-act="directions"><span class="cut">${esc(p.view.scope === 'project' ? t('全部方向', 'All directions') : p.view.group)}</span>${icon('chevron-down', 14)}</button>` : `<strong class="cut">${pageName(key)}</strong>`}${p.demo ? `<span class="tag optional">${t('示例', 'Sample')}</span>` : ''}`
-    : `<strong>Research Routes</strong>`
+    : `<strong>Tracory</strong>`
   const sideKeys = p ? pref.order.filter(k => !pref.hide.includes(k)) : ['home', 'plugins']
-  const sidebar = `<nav class="sidebar"><div class="brand ${lang === 'en' ? 'alt' : ''}"><img alt="" src="./mark.svg"><span>${t('研究路线', 'Research Routes')}</span></div>
+  const sidebar = `<nav class="sidebar"><div class="brand"><img alt="" src="./mark.svg"><span>Tracory</span></div>
  ${sideKeys.map(side).join('')}
  <div class="navend">${side('settings')}</div></nav>`
   return `<header class="top">${ib('sidebar', 'panel-left', t('切换侧栏', 'Toggle sidebar'))}
@@ -453,7 +453,7 @@ function help() {
  ]
    .map(([title, desc]) => `<div><h3>${title}</h3><p>${desc}</p></div>`)
    .join('')}
- <small>Research Routes · ${VERSION}</small></div>`
+ <small>Tracory · ${VERSION}</small></div>`
   })
 }
 async function action(a, id, el) {
@@ -755,7 +755,7 @@ async function action(a, id, el) {
         ),
         t('导出 JSON', 'Export JSON'),
         async () => {
-          if (await exportFile('Research-Routes.json', JSON.stringify(portable(pr), null, 2)))
+          if (await exportFile('Tracory.json', JSON.stringify(portable(pr), null, 2)))
             toast(t('已导出', 'Exported'))
         }
       )

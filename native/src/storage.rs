@@ -258,7 +258,7 @@ pub fn check_complete(
         }
         let success = state.finish_check().is_ok() && success;
         println!(
-            "Research Routes self-check: {}",
+            "Tracory self-check: {}",
             if success { "OK" } else { "failed" }
         );
         app.exit(if success { 0 } else { 2 });
@@ -270,7 +270,7 @@ pub async fn import_project(state: tauri::State<'_, Storage>) -> Result<String> 
         return Err("blocked");
     }
     let Some(f) = rfd::AsyncFileDialog::new()
-        .add_filter("Research Routes", &["json"])
+        .add_filter("Tracory", &["json"])
         .pick_file()
         .await
     else {
@@ -293,7 +293,7 @@ pub async fn export_file(
     }
     if !matches!(
         filename.as_str(),
-        "Research-Routes.json"
+        "Tracory.json"
             | "example.feed.json"
             | "Research-Map.svg"
             | "Research-Map.png"

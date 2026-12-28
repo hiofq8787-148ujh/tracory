@@ -21,7 +21,7 @@ def dependency_list(targets):
         output=subprocess.check_output(['cargo','tree','--locked','--offline','--target',target,
             '-e','normal','--prefix','none','--format','{p}|{l}'],cwd=ROOT/'native',text=True,encoding='utf-8')
         for line in output.splitlines():
-            if line.startswith('research-routes '):
+            if line.startswith('tracory '):
                 continue
             info,license_id=line.replace(' (*)','').split('|')
             name,version=info.split()[:2]
@@ -47,8 +47,8 @@ def texts(name,version):
 def generate(targets,out):
     entries=dependency_list(targets)
     docs=defaultdict(list)
-    parts=['Research Routes · Apache-2.0', (ROOT/'LICENSE').read_text(encoding='utf-8').strip(),
-           'Research Routes · Third-party notices',
+    parts=['Tracory · Apache-2.0', (ROOT/'LICENSE').read_text(encoding='utf-8').strip(),
+           'Tracory · Third-party notices',
            'The following Rust components are used unmodified. Versioned source links are provided for each package. Feed data and user projects are not distributed here.']
     for name,v,lic in entries:
         ref=name+' '+v

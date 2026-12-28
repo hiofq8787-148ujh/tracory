@@ -446,16 +446,12 @@ kbd {
   padding: 0 3px;
   font-size: 1.26em;
   font-weight: 690;
-  letter-spacing: 0.02em;
+  letter-spacing: -0.025em;
   color: var(--h);
 }
 .brand img {
   width: 35px;
   height: 35px;
-}
-.brand.alt {
-  font-size: 1.08em;
-  line-height: 1.25;
 }
 .navbtn {
   flex: none;

@@ -1,4 +1,4 @@
-# 第一次使用研究路线
+# 第一次使用 Tracory
 
 [返回主页](../README.md) · [安装与下载](installation.md) · [界面图册](gallery.md) · [插件配置](connections.md)
 
@@ -6,9 +6,9 @@
 
 ## 1　打开实验项目
 
-下载[离线演示和模板](https://github.com/hiofq8787-148ujh/research-routes/releases/download/v1.0.1-beta.1/Research-Routes-1.0.1-Trial.zip)并解压。
+下载[离线演示和模板](https://github.com/hiofq8787-148ujh/tracory/releases/download/v1.0.1-beta.2/Tracory-1.0.1-Trial.zip)并解压。
 
-- **先看效果**　用浏览器打开 `Research-Routes.html`。初始项目就是实验模板。刷新会还原，真实连接已关闭。
+- **先看效果**　用浏览器打开 `Tracory.html`。初始项目就是实验模板。刷新会还原，真实连接已关闭。
 - **需要保存**　在桌面应用首次启动页点 **导入项目文件**，或在 **总览** 点 **导入项目**。选择 `templates/paired-experiment.json`。导入后应有 4 个方向、15 个步骤。下图是依次导入全部四套模板后的总览。
 
 [![总览展示四个项目、当前进度和待办](images/dashboard.png)](images/dashboard.png)

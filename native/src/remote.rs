@@ -102,7 +102,7 @@ impl<'a> Api<'a> {
             return Err("auth");
         }
         let client = Client::builder()
-            .user_agent(concat!("Research-Routes/", env!("CARGO_PKG_VERSION")))
+            .user_agent(concat!("Tracory/", env!("CARGO_PKG_VERSION")))
             .redirect(Policy::none())
             .https_only(true)
             .connect_timeout(Duration::from_secs(12))

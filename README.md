@@ -1,20 +1,20 @@
-<p align="center"><img src="docs/images/header.png" alt="研究路线 Research Routes · 从项目全图到每一条实验记录" width="100%"></p>
+<p align="center"><img src="docs/images/header.png" alt="Tracory · Trace every result back to its evidence." width="100%"></p>
 
-<p align="center"><strong>1.0.1 公开测试版</strong>　·　简体中文 / English　·　无需注册　·　<a href="README.en.md">English guide</a></p>
+<p align="center"><strong>Tracory 1.0.1 · Public Beta</strong>　·　本地保存　·　无需注册　·　<a href="README.en.md">English guide</a></p>
 
 <p align="center">
-  <a href="https://github.com/hiofq8787-148ujh/research-routes/releases/download/v1.0.1-beta.1/Research-Routes-1.0.1-Windows-x64.exe"><img src="docs/images/windows.png" width="29%" alt="下载 Windows 10 或 11 x64 安装包 .exe"></a>
+  <a href="https://github.com/hiofq8787-148ujh/tracory/releases/download/v1.0.1-beta.2/Tracory-1.0.1-Windows-x64.exe"><img src="docs/images/windows.png" width="29%" alt="下载 Windows 10 或 11 x64 安装包 .exe"></a>
   &nbsp;
-  <a href="https://github.com/hiofq8787-148ujh/research-routes/releases/download/v1.0.1-beta.1/Research-Routes-1.0.1-macOS-universal.dmg"><img src="docs/images/macos.png" width="29%" alt="下载 macOS 13 及以上通用安装包 .dmg"></a>
+  <a href="https://github.com/hiofq8787-148ujh/tracory/releases/download/v1.0.1-beta.2/Tracory-1.0.1-macOS-universal.dmg"><img src="docs/images/macos.png" width="29%" alt="下载 macOS 13 及以上通用安装包 .dmg"></a>
   &nbsp;
-  <a href="https://github.com/hiofq8787-148ujh/research-routes/releases/download/v1.0.1-beta.1/Research-Routes-1.0.1-Trial.zip"><img src="docs/images/trial.png" width="29%" alt="试用免安装演示和四套项目模板 .zip"></a>
+  <a href="https://github.com/hiofq8787-148ujh/tracory/releases/download/v1.0.1-beta.2/Tracory-1.0.1-Trial.zip"><img src="docs/images/trial.png" width="29%" alt="试用免安装演示和四套项目模板 .zip"></a>
 </p>
 
-<p align="center"><a href="docs/installation.md">安装和校验</a>　·　<a href="docs/guide.md">图文教程</a>　·　<a href="docs/gallery.md">界面图册</a>　·　<a href="https://github.com/hiofq8787-148ujh/research-routes/releases/tag/v1.0.1-beta.1">发布说明</a>　·　<a href="https://github.com/hiofq8787-148ujh/research-routes/issues/new/choose">反馈问题</a></p>
+<p align="center"><a href="docs/installation.md">安装和校验</a>　·　<a href="docs/guide.md">图文教程</a>　·　<a href="docs/gallery.md">界面图册</a>　·　<a href="https://github.com/hiofq8787-148ujh/tracory/releases/tag/v1.0.1-beta.2">发布说明</a>　·　<a href="https://github.com/hiofq8787-148ujh/tracory/issues/new/choose">反馈问题</a></p>
 
-**上次做到哪一步了？这个结论用的是哪组数据？** 研究路线把实验、推导和结果放在一张可缩放的图里。选中一个步骤，右边就能看见它的前提、记录和下一步。项目保存在本机，断网也能编辑。
+**上次做到哪一步了？这个结论用的是哪组数据？** Tracory 把实验、推导和结果放在一张可缩放的图里。选中一个步骤，右边就能看见它的前提、记录和下一步。项目保存在本机，断网也能编辑。
 
-> **首次体验建议选离线试用。** 解压后用浏览器打开 `Research-Routes.html`，无需安装或登录。试用页刷新后还原。桌面版支持 Windows 10/11 x64 和 macOS 13 以上版本。Windows 安装包未签名，Mac 版未经 Apple 公证，系统可能拦截。请先看[安装与测试范围](docs/installation.md)。
+> **首次体验建议选离线试用。** 解压后用浏览器打开 `Tracory.html`，无需安装或登录。试用页刷新后还原。桌面版支持 Windows 10/11 x64 和 macOS 13 以上版本。Windows 安装包未签名，Mac 版未经 Apple 公证，系统可能拦截。请先看[安装与测试范围](docs/installation.md)。
 
 [![项目总图。虚构的路温实验分为十五个步骤，选中温差计算后右侧显示六次读数。](docs/images/map.png)](docs/images/map.png)
 
@@ -60,7 +60,7 @@
 | [软件测试](examples/templates/desktop-review.json) · 12 步 | 对照已通过的检查和仍需实机验证的项目 |
 | [空白课题](examples/templates/new-project.json) · 6 步 | 从研究问题开始，填写对照、结果和限制 |
 
-**[下载四套模板和离线演示](https://github.com/hiofq8787-148ujh/research-routes/releases/download/v1.0.1-beta.1/Research-Routes-1.0.1-Trial.zip)**　·　[按图操作](docs/guide.md)　·　[查看全部界面](docs/gallery.md)
+**[下载四套模板和离线演示](https://github.com/hiofq8787-148ujh/tracory/releases/download/v1.0.1-beta.2/Tracory-1.0.1-Trial.zip)**　·　[按图操作](docs/guide.md)　·　[查看全部界面](docs/gallery.md)
 
 ## 连接来源，保留本地编辑
 
@@ -79,7 +79,7 @@
 
 ## 公开测试
 
-Apple 芯片 Mac 已完成桌面自检。Intel Mac 已核对目标架构，Windows 已解包检查主程序和依赖，两者尚待实机验证。欢迎提交[问题或建议](https://github.com/hiofq8787-148ujh/research-routes/issues/new/choose)，请用示例复现，避免粘贴个人笔记、访问令牌或私有仓库内容。
+Apple 芯片 Mac 已完成桌面自检。Intel Mac 已核对目标架构，Windows 已解包检查主程序和依赖，两者尚待实机验证。欢迎提交[问题或建议](https://github.com/hiofq8787-148ujh/tracory/issues/new/choose)，请用示例复现，避免粘贴个人笔记、访问令牌或私有仓库内容。
 
 [测试记录](docs/testing.md) · [构建与复核](docs/build.md) · [更新日志](CHANGELOG.md) · [校验值](docs/SHA256SUMS.txt)
 

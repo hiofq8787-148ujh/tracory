@@ -1,8 +1,8 @@
-[中文主页](README.md) · [Release notes](https://github.com/hiofq8787-148ujh/research-routes/releases/tag/v1.0.1-beta.1) · [Gallery](docs/gallery.md) · [Report a problem](https://github.com/hiofq8787-148ujh/research-routes/issues/new/choose)
+[中文主页](README.md) · [Release notes](https://github.com/hiofq8787-148ujh/tracory/releases/tag/v1.0.1-beta.2) · [Gallery](docs/gallery.md) · [Report a problem](https://github.com/hiofq8787-148ujh/tracory/issues/new/choose)
 
-# Research Routes
+# Tracory
 
-**A local workspace for following a result back to its evidence.** Start with a question, connect experiments and derivations, then zoom from a whole project to a single reading. Each step can hold a method, findings, evidence, a status and the next task. The interface is available in English and Simplified Chinese.
+**Trace every result back to its evidence.** Start with a question, connect experiments and derivations, then zoom from a whole project to a single reading. Each step can hold a method, findings, evidence, a status and the next task. The interface is available in English and Simplified Chinese.
 
 [![A sample project showing two temperature measurements, paired differences and a chart of six readings](docs/images/map.png)](docs/images/map.png)
 
@@ -10,9 +10,9 @@
 
 | File | Who it is for |
 | --- | --- |
-| [Offline demo and four templates](https://github.com/hiofq8787-148ujh/research-routes/releases/download/v1.0.1-beta.1/Research-Routes-1.0.1-Trial.zip) | Unzip and open `Research-Routes.html` in a modern browser. Reloading resets edits. Live connections are disabled. |
-| [Windows installer](https://github.com/hiofq8787-148ujh/research-routes/releases/download/v1.0.1-beta.1/Research-Routes-1.0.1-Windows-x64.exe) | Windows 10 or 11 on x64. Installs for the current user. If WebView2 is missing, the installer offers to fetch the runtime from Microsoft. |
-| [macOS universal disk image](https://github.com/hiofq8787-148ujh/research-routes/releases/download/v1.0.1-beta.1/Research-Routes-1.0.1-macOS-universal.dmg) | macOS 13 or later. Drag Research Routes to Applications. Includes Apple silicon and Intel builds. |
+| [Offline demo and four templates](https://github.com/hiofq8787-148ujh/tracory/releases/download/v1.0.1-beta.2/Tracory-1.0.1-Trial.zip) | Unzip and open `Tracory.html` in a modern browser. Reloading resets edits. Live connections are disabled. |
+| [Windows installer](https://github.com/hiofq8787-148ujh/tracory/releases/download/v1.0.1-beta.2/Tracory-1.0.1-Windows-x64.exe) | Windows 10 or 11 on x64. Installs for the current user. If WebView2 is missing, the installer offers to fetch the runtime from Microsoft. |
+| [macOS universal disk image](https://github.com/hiofq8787-148ujh/tracory/releases/download/v1.0.1-beta.2/Tracory-1.0.1-macOS-universal.dmg) | macOS 13 or later. Drag Tracory to Applications. Includes Apple silicon and Intel builds. |
 
 This is a **public beta**. The Windows installer is unsigned. The Mac build is ad hoc signed and has no Apple notarization. Your OS may block the download or first launch. Keep system protection enabled. Check the [SHA-256 values](docs/SHA256SUMS.txt) and choose the offline demo if you cannot verify a build. Apple silicon passed a local startup self-check. Intel Mac and Windows still need real-device validation.
 

@@ -1,6 +1,6 @@
 # 界面图册
 
-[主页](../README.md) · [操作教程](guide.md) · [下载离线演示](https://github.com/hiofq8787-148ujh/research-routes/releases/download/v1.0.1-beta.1/Research-Routes-1.0.1-Trial.zip)
+[主页](../README.md) · [操作教程](guide.md) · [下载离线演示](https://github.com/hiofq8787-148ujh/tracory/releases/download/v1.0.1-beta.2/Tracory-1.0.1-Trial.zip)
 
 这里有 20 张 3840 × 2400 的界面截图，来自 1.0.1 前端的独立 Chrome 测试环境。点缩略图可查看原图。路温实验使用虚构数据，软件测试项目展示当时的运行记录。
 

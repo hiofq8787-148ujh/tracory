@@ -12,7 +12,7 @@ use std::{
 use tauri::Manager;
 use zeroize::Zeroizing;
 
-const SERVICE: &str = "studio.researchroutes.desktop.readonly";
+const SERVICE: &str = "studio.tracory.desktop.readonly";
 #[derive(Serialize, Deserialize, Default, Clone)]
 pub struct Binding {
     pub id: String,

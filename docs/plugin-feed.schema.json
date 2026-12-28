@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Research Routes local read-only source, version 1",
+  "title": "Tracory local read-only source, version 1",
   "description": "A complete UTF-8 snapshot, up to 4 MiB. Keep IDs stable. The app does not execute code or open URLs from this format.",
   "type": "object",
   "required": ["format", "items"],

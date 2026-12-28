@@ -1,10 +1,10 @@
-# Research Routes
+# Tracory
 
-## 1.0.1 · Public Beta 1
+## Tracory 1.0.1 · Public Beta 2
 
-[发布页](https://github.com/hiofq8787-148ujh/research-routes/releases/tag/v1.0.1-beta.1) · [安装说明](docs/installation.md) · [校验值](docs/SHA256SUMS.txt)
+[发布页](https://github.com/hiofq8787-148ujh/tracory/releases/tag/v1.0.1-beta.2) · [安装说明](docs/installation.md) · [校验值](docs/SHA256SUMS.txt)
 
-- 首次公开测试。分别提供 Windows x64 安装器、macOS 通用磁盘映像，以及离线演示与四套模板。
+- 首个面向公众的 Tracory 版本。使用独立的本机工作区，兼容此前的项目 JSON 格式。分别提供 Windows x64 安装器、macOS 通用磁盘映像，以及离线演示与四套模板。
 - 新增中英文入口、图文教程、样例图册和反馈表单。公开构建隐藏本机编译目录，随包附带项目和依赖的许可。
 - 画布增加五档卡片内容。用左下角的菜单直接切换，或在触控板、滚轮和加减按钮上连续缩放。大图按视野加载详细内容。
 - 选中推导节点放大可预览能放下的独立公式。数值图增加纵轴范围，完整推导和数据保留在右栏。

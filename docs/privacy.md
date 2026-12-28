@@ -1,13 +1,13 @@
 # 本机数据和分享范围
 
-Research Routes 使用独立应用标识 `studio.researchroutes.desktop`。首次启动没有真实项目、账号、令牌或目录授权。示例只使用内置的虚构读数，点「打开示例」后才加入工作区。
+Tracory 使用独立应用标识 `studio.tracory.desktop`。首次启动没有真实项目、账号、令牌或目录授权。示例只使用内置的虚构读数，点「打开示例」后才加入工作区。
 
 ## 数据存放位置
 
 | 内容 | 存放位置 |
 | --- | --- |
-| macOS 工作区 | `~/Library/Application Support/studio.researchroutes.desktop/` |
-| Windows 工作区 | `%APPDATA%\studio.researchroutes.desktop\` |
+| macOS 工作区 | `~/Library/Application Support/studio.tracory.desktop/` |
+| Windows 工作区 | `%APPDATA%\studio.tracory.desktop\` |
 | `workspace.json` | 项目、步骤、关联资料预览、显示设置、待办、历史 |
 | `previous.json` | 上一次有效保存，部分恢复场景会保留上一份可用版本 |
 | `connections.json` | 连接 ID、类型、已选目录或资源标识、分支以及记住令牌的选择 |

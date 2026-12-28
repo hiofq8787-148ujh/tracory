@@ -1,6 +1,6 @@
 {
   "format": "research-routes/1",
-  "name": "研究路线 1.0.1 · 软件测试",
+  "name": "Tracory 1.0.1 · 软件测试",
   "goal": "在 Apple 芯片 Mac 上完成的本地测试。Windows 和 Intel Mac 需要实机验收。",
   "groups": [
     "功能验证",

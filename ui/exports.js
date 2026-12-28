@@ -97,7 +97,7 @@ async function slides(p, L, c) {
   const deck = new window.PptxGenJS()
   deck.layout = 'LAYOUT_WIDE'
   deck.title = p.name
-  deck.author = 'Research Routes'
+  deck.author = 'Tracory'
   deck.company = ''
   const s = deck.addSlide(),
     r = Math.min(12.7 / c.width, 6.95 / c.height)

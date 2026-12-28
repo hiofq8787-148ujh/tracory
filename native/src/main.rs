@@ -47,7 +47,7 @@ fn main() {
                 Err(code) => {
                     if !check {
                         let _ = rfd::MessageDialog::new()
-                            .set_title("Research Routes")
+                            .set_title("Tracory")
                             .set_description(if code == "locked" {
                                 "工作区已在其他窗口打开。\nWorkspace already open."
                             } else {
@@ -90,7 +90,7 @@ fn main() {
         ])
         .build(tauri::generate_context!());
     let Ok(app) = app else {
-        eprintln!("Research Routes failed to initialize");
+        eprintln!("Tracory failed to initialize");
         std::process::exit(1);
     };
     app.run(|handle, event| {

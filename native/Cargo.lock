@@ -2529,28 +2529,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "research-routes"
-version = "1.0.1"
-dependencies = [
- "base64 0.22.1",
- "dunce",
- "fs2",
- "keyring",
- "reqwest 0.12.28",
- "rfd",
- "serde",
- "serde_json",
- "tauri",
- "tauri-build",
- "tempfile",
- "time",
- "url",
- "uuid",
- "walkdir",
- "zeroize",
-]
-
-[[package]]
 name = "rfd"
 version = "0.17.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3639,6 +3617,28 @@ name = "tracing-core"
 version = "0.1.37"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "35ce68ad442924d0ecb5b35745e9f6c4acff2825ebb76cfccafacef9eed5315f"
+
+[[package]]
+name = "tracory"
+version = "1.0.1"
+dependencies = [
+ "base64 0.22.1",
+ "dunce",
+ "fs2",
+ "keyring",
+ "reqwest 0.12.28",
+ "rfd",
+ "serde",
+ "serde_json",
+ "tauri",
+ "tauri-build",
+ "tempfile",
+ "time",
+ "url",
+ "uuid",
+ "walkdir",
+ "zeroize",
+]
 
 [[package]]
 name = "tray-icon"

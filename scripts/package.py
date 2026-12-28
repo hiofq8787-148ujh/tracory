@@ -10,7 +10,7 @@ NAME=CONFIG['productName']
 MAC_TARGETS=['aarch64-apple-darwin','x86_64-apple-darwin']
 ICON=ROOT/'native/icons'
 GUIDE=ROOT/'docs/Quick-Start.txt'
-BIN='research-routes'
+BIN='tracory'
 BOOT_NAME='MicrosoftEdgeWebview2Setup.exe'
 BOOT_SHA='63e5bf691a7ef836950a28ab98dca63a0572bdadabe15a69588e61cf7f1812a1'
 DLL_SHA='86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5'
@@ -62,13 +62,13 @@ def mac(args,work):
     call('codesign','--force','--timestamp=none','--sign','-',app)
     call('codesign','--verify','--strict','--deep','--all-architectures',app)
     (app_dir/'Applications').symlink_to('/Applications',target_is_directory=True)
-    guide='将 Research Routes 拖入「应用程序」，或在磁盘映像中直接试用。\nDrag Research Routes to Applications, or try it from this disk image.\n\n'
+    guide='将 Tracory 拖入「应用程序」，或在磁盘映像中直接试用。\nDrag Tracory to Applications, or try it from this disk image.\n\n'
     (app_dir/'Read Me.txt').write_text(guide+GUIDE.read_text(encoding='utf-8'),encoding='utf-8')
     image=work/'app.dmg'
     call('hdiutil','create','-quiet','-fs','HFS+','-volname',NAME,'-srcfolder',app_dir,
          '-format','UDZO','-nospotlight',image)
     call('hdiutil','verify','-quiet',image)
-    image.rename(args.out/f'Research-Routes-{VERSION}-macOS-universal.dmg')
+    image.rename(args.out/f'Tracory-{VERSION}-macOS-universal.dmg')
 
 def windows(args,work):
     target=args.windows_target
@@ -87,7 +87,7 @@ def windows(args,work):
     generate([target],work/'Third Party Notices.txt')
     flag='/' if os.name=='nt' else '-'
     call(args.makensis,flag+'INPUTCHARSET', 'UTF8',flag+'V3',flag+'DVERSION='+VERSION,'windows.nsi',cwd=work)
-    (work/'ResearchRoutes-x64.exe').rename(args.out/f'Research-Routes-{VERSION}-Windows-x64.exe')
+    (work/'Tracory-x64.exe').rename(args.out/f'Tracory-{VERSION}-Windows-x64.exe')
 
 def main():
     parser=argparse.ArgumentParser()
@@ -108,7 +108,7 @@ def main():
     if args.platform in ('windows','all'):
         with tempfile.TemporaryDirectory(dir=args.out,suffix='.noindex') as tmp:
             windows(args,Path(tmp))
-    outputs=sorted(p for p in args.out.glob('Research-Routes-'+VERSION+'-*') if p.suffix in ('.dmg','.exe'))
+    outputs=sorted(p for p in args.out.glob('Tracory-'+VERSION+'-*') if p.suffix in ('.dmg','.exe'))
     lines=[hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.name for p in outputs]
     (args.out/'SHA256SUMS.txt').write_bytes(('\n'.join(lines)+'\n').encode('ascii'))
     print('\n'.join(lines))

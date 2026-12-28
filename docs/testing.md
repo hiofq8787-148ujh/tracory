@@ -1,8 +1,8 @@
 # 公开测试版的验证范围
 
-[返回主页](../README.md) · [安装说明](installation.md) · [反馈问题](https://github.com/hiofq8787-148ujh/research-routes/issues/new/choose)
+[返回主页](../README.md) · [安装说明](installation.md) · [反馈问题](https://github.com/hiofq8787-148ujh/tracory/issues/new/choose)
 
-应用版本为 1.0.1，发布标签为 `v1.0.1-beta.1`。以下记录区分浏览器中的界面测试、桌面程序自检和安装包静态检查。它们覆盖的内容不同。
+应用版本为 1.0.1，发布标签为 `v1.0.1-beta.2`。以下记录区分浏览器中的界面测试、桌面程序自检和安装包静态检查。它们覆盖的内容不同。
 
 [![测试说明。合成路线、文字检查、应用自检和待验证平台](images/tests.png)](images/tests.png)
 

@@ -1,4 +1,4 @@
-"""A file connector for Research Routes. No network, account or external package."""
+"""A file connector for Tracory. No network, account or external package."""
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 from datetime import datetime, timezone

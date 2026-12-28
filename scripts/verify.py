@@ -17,7 +17,7 @@ def pe(file,machine,subsystem=2):
 
 def scan(root):
     paths=[p for p in root.rglob('*') if p.is_file() and not p.is_symlink()]
-    markers=[str(Path.home()),'/.ssh/id_rsa','/Library/Application Support/Research Routes/workspace.json']
+    markers=[str(Path.home()),'/.ssh/id_rsa','/Library/Application Support/Tracory/workspace.json']
     for file in paths:
         require(file.name not in {'workspace.json','previous.json','connections.json','.env','.git','workspace.lock'},'Unexpected workspace file')
         data=file.read_bytes()
@@ -56,9 +56,9 @@ def check_windows(exe,tmp,args):
     pe(exe,0x14c)
     unpack=tmp/'unpack'
     call(args.seven,'x','-bd','-bso0','-y','-o'+str(unpack),exe)
-    client=unpack/'Research Routes.exe'
+    client=unpack/'Tracory.exe'
     body=pe(client,0x8664)
-    expect=args.target_dir/args.windows_target/'release/research-routes.exe'
+    expect=args.target_dir/args.windows_target/'release/tracory.exe'
     require(expect.read_bytes()==body,'Setup packed the wrong program')
     loader=unpack/'WebView2Loader.dll'
     pe(loader,0x8664,0)
@@ -78,8 +78,8 @@ def main():
     args=parser.parse_args()
     folder=args.out.resolve()
     digests={k:v for v,k in (r.split('  ',1) for r in (folder/'SHA256SUMS.txt').read_text(encoding='ascii').splitlines())}
-    images=[*folder.glob('Research-Routes-'+VERSION+'-*.dmg')]
-    packs=[*folder.glob('Research-Routes-'+VERSION+'-*.exe')]
+    images=[*folder.glob('Tracory-'+VERSION+'-*.dmg')]
+    packs=[*folder.glob('Tracory-'+VERSION+'-*.exe')]
     require(len(images)==1 and len(packs)==1 and len(digests)==2,'Expected one installer per system')
     for f in images+packs:verify(f,digests[f.name])
     with tempfile.TemporaryDirectory(suffix='.noindex') as tmp:
