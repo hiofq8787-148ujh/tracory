@@ -1,0 +1,21 @@
+name: 功能建议 · Feature request
+description: 描述一个具体的使用场景。Describe the task you want to complete.
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请用虚构场景说明。不要公开上传原始研究资料或任何访问令牌。
+        Use a fictional example. Do not attach private research or credentials.
+  - type: textarea
+    id: task
+    attributes:
+      label: 你想完成什么 / What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 哪个操作最费力，希望怎样改进 / What takes the most effort and what would help?
+    validations:
+      required: true

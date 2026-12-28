@@ -1,0 +1,47 @@
+name: 报告问题 · Bug report
+description: 用示例说明哪里与预期不同。Reproduce a problem with sample data.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里的内容会公开。请用虚构项目或随附模板复现。不要粘贴令牌、个人笔记、私有仓库地址、工作区文件或未脱敏的截图。
+        Issues are public. Use dummy data. Remove credentials, personal paths and private project details.
+  - type: input
+    id: environment
+    attributes:
+      label: 系统、芯片与版本 / OS, architecture and app version
+      placeholder: macOS 15, Apple silicon, 1.0.1
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 出现问题的位置 / Area
+      options:
+        - 安装或启动 / Install or launch
+        - 路线图或缩放 / Map or zoom
+        - 编辑或保存 / Editing or saving
+        - 插件与同步 / Plugins and sync
+        - 导入或导出 / Import or export
+        - 离线演示 / Offline demo
+        - 其他 / Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      description: 如与界面有关，写明语言、字号与画布倍率。Include language, font size and zoom for display issues.
+      placeholder: |
+        1. 导入实验对照模板
+        2. 选择计算每组温差
+        3. 切换到 229%
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期与实际结果 / Expected and actual results
+    validations:
+      required: true

@@ -1,0 +1,220 @@
+{
+  "format": "research-routes/1",
+  "name": "均值与平方误差 · 示例",
+  "goal": "用完整的等式证明，算术平均数是使平方误差和最小的唯一常数。",
+  "groups": [
+    "命题与条件",
+    "代数推导",
+    "结论核对"
+  ],
+  "nodes": [
+    {
+      "id": "proof",
+      "title": "证明最小值唯一",
+      "group": "结论核对",
+      "kind": "proof",
+      "status": "done",
+      "summary": "对任意实数 a，比较它与均值处的误差。",
+      "result": "只有 a 等于样本均值时，平方误差和最小。",
+      "next": "分别核对单个样本和全相同样本。",
+      "data": "",
+      "body": "**1　问题与记号**\n给定 $n\\ge 1$ 个实数，取任意 $a\\in\\mathbb R$。$$\\bar x=\\frac1n\\sum_i x_i,\\quad S(a)=\\sum_i(x_i-a)^2$$**2　偏差之和为零**\n令 $u_i=x_i-\\bar x$，$v=\\bar x-a$。由均值定义，$$\\sum_i u_i=\\sum_i x_i-n\\bar x=0$$**3　展开后合并**\n因 $x_i-a=u_i+v$，逐项平方并求和。$$S(a)=\\sum_i u_i^2+2v\\sum_i u_i+nv^2$$中间一项为零，第一项是 $S(\\bar x)$。于是$$S(a)-S(\\bar x)=n(a-\\bar x)^2\\ge 0$$**4　等号条件**\n因为 $n>0$，等号当且仅当 $a=\\bar x$ 成立。所以算术平均数是唯一的最小点。",
+      "parents": [
+        "identity"
+      ],
+      "refs": [],
+      "fav": true
+    },
+    {
+      "id": "given",
+      "title": "写清已知条件",
+      "group": "命题与条件",
+      "kind": "note",
+      "status": "done",
+      "summary": "给定 n 个实数，n 至少为 1。",
+      "result": "比较任意实数 a 的平方误差和。",
+      "next": "写出目标函数。",
+      "data": "",
+      "body": "设 $n\\ge 1$ 为整数，$x_1,\\ldots,x_n\\in\\mathbb R$。允许数值重复。",
+      "parents": [],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "mean",
+      "title": "定义算术平均数",
+      "group": "命题与条件",
+      "kind": "step",
+      "status": "done",
+      "summary": "把所有数相加，再除以个数。",
+      "result": "平均数是一个确定的实数。",
+      "next": "把每个数写成均值加上偏差。",
+      "data": "",
+      "body": "设样本均值为$$\\bar x=\\frac{1}{n}\\sum_{i=1}^n x_i$$因此 $n\\bar x=\\sum_i x_i$。",
+      "parents": [
+        "given"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "zero",
+      "title": "证明偏差之和为零",
+      "group": "代数推导",
+      "kind": "proof",
+      "status": "done",
+      "summary": "把均值定义代入偏差和。",
+      "result": "交叉项中会出现这个和。",
+      "next": "将其代入展开式。",
+      "data": "",
+      "body": "由均值定义直接得到$$\\sum_i (x_i-\\bar x)=\\sum_i x_i-n\\bar x=0$$",
+      "parents": [
+        "mean"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "objective",
+      "title": "写出平方误差和",
+      "group": "命题与条件",
+      "kind": "step",
+      "status": "done",
+      "summary": "用常数 a 近似每一个样本。",
+      "result": "误差平方后相加，目标是让总和最小。",
+      "next": "与取均值时的误差比较。",
+      "data": "",
+      "body": "定义 $S(a)=\\sum_i(x_i-a)^2$。这里的和对 $i=1,\\ldots,n$ 求取。",
+      "parents": [
+        "given"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "expand",
+      "title": "逐项展开平方",
+      "group": "代数推导",
+      "kind": "proof",
+      "status": "done",
+      "summary": "在每个差值中加上再减去均值。",
+      "result": "得到平方项、交叉项和常数项。",
+      "next": "将每一类分别求和。",
+      "data": "",
+      "body": "对于任意 $i$，令 $u_i=x_i-\\bar x$、$v=\\bar x-a$。由完全平方公式，$$(x_i-a)^2=u_i^2+2u_iv+v^2$$",
+      "parents": [
+        "mean",
+        "objective"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "identity",
+      "title": "消去交叉项",
+      "group": "代数推导",
+      "kind": "proof",
+      "status": "done",
+      "summary": "用偏差和为零消去交叉项。",
+      "result": "误差增加量等于 n 乘以 a 与均值之差的平方。",
+      "next": "核对非负性和等号条件。",
+      "data": "",
+      "body": "将展开式对 $i$ 求和，因 $v$ 与 $i$ 无关，交叉项为 $2v\\sum_i u_i=0$。因此$$S(a)-S(\\bar x)=n(a-\\bar x)^2$$",
+      "parents": [
+        "expand",
+        "zero"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "check",
+      "title": "核对边界情形",
+      "group": "结论核对",
+      "kind": "note",
+      "status": "done",
+      "summary": "检查单个样本和所有样本相同的情况。",
+      "result": "两种情况下仍有唯一最小点。",
+      "next": "",
+      "data": "",
+      "body": "当 $n=1$ 时，$S(a)=(x_1-a)^2$。当所有 $x_i=c$ 时，$S(a)=n(c-a)^2$。两者都只在均值处等于零。",
+      "parents": [
+        "proof"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "example",
+      "title": "代入三项检验",
+      "group": "结论核对",
+      "kind": "result",
+      "status": "done",
+      "summary": "取 2、4、6 三个实数，比较不同常数。",
+      "result": "均值为 4，平方误差和为 8。",
+      "next": "",
+      "data": "取值 3 = 11\n取值 4 = 8\n取值 5 = 11",
+      "body": "示例仅用来核算。一般情形由前面的恒等式和等号条件保证。",
+      "parents": [
+        "check"
+      ],
+      "refs": [],
+      "fav": false
+    }
+  ],
+  "positions": [
+    [
+      "given",
+      28,
+      28
+    ],
+    [
+      "mean",
+      341,
+      28
+    ],
+    [
+      "zero",
+      654,
+      28
+    ],
+    [
+      "objective",
+      28,
+      248
+    ],
+    [
+      "expand",
+      341,
+      248
+    ],
+    [
+      "identity",
+      654,
+      248
+    ],
+    [
+      "proof",
+      654,
+      468
+    ],
+    [
+      "check",
+      341,
+      468
+    ],
+    [
+      "example",
+      28,
+      468
+    ]
+  ],
+  "tasks": [
+    {
+      "node": "proof",
+      "title": "对照展开式检查求和范围和等号条件",
+      "done": true,
+      "due": ""
+    }
+  ]
+}

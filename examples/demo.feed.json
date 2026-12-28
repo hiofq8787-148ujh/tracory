@@ -1,0 +1,50 @@
+{
+  "format": "research-routes.feed/v1",
+  "name": "虚构示例 · 环境传感器",
+  "items": [
+    {
+      "id": "calibration",
+      "title": "记录校准参考值",
+      "date": "2026-01-01T09:00:00Z",
+      "text": "校准前读数为 20.2 °C，参考值为 20.0 °C。"
+    },
+    {
+      "id": "indoor",
+      "title": "室内测量",
+      "date": "2026-01-01T09:15:00Z",
+      "text": "示例记录。",
+      "parents": [
+        "calibration"
+      ]
+    },
+    {
+      "id": "outdoor",
+      "title": "室外测量",
+      "date": "2026-01-01T09:15:00Z",
+      "text": "示例记录。",
+      "parents": [
+        "calibration"
+      ]
+    },
+    {
+      "id": "compare",
+      "title": "比较室内和室外温度",
+      "date": "2026-01-01T12:00:00Z",
+      "text": "核对记录时刻与校准方式。",
+      "details": {
+        "kind": "result",
+        "data": "室内 = 20.0 °C\n室外 = 23.0 °C",
+        "body": "以下均为虚构数字，仅用于演示。\n\n$$\\Delta T = T_{out}-T_{in} = 23.0-20.0 = 3.0$$",
+        "result": "这次的室外读数比室内高 3.0 °C。",
+        "next": "确认校准值和记录时间，再复测。"
+      },
+      "parents": [
+        "indoor",
+        "outdoor"
+      ],
+      "refs": [
+        "calibration"
+      ]
+    }
+  ]
+}

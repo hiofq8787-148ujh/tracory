@@ -1,0 +1,362 @@
+{
+  "format": "research-routes/1",
+  "name": "树荫与路面温差 · 示例",
+  "goal": "同一条街上，树荫下的路面比日照处凉多少？本项目的读数均为虚构，只用于演示操作。",
+  "groups": [
+    "选点采样",
+    "数据复核",
+    "温差分析",
+    "结论与限制"
+  ],
+  "nodes": [
+    {
+      "id": "delta",
+      "title": "计算每组温差",
+      "group": "温差分析",
+      "kind": "result",
+      "status": "doing",
+      "summary": "用日照路温减去树荫路温。",
+      "result": "树荫下平均低 5.87 °C。结论只适用于这 25 分钟。",
+      "next": "复核测温偏差，再换一天复测。",
+      "data": "12:00 = 5.0 °C\n12:05 = 5.5 °C\n12:10 = 5.9 °C\n12:15 = 6.1 °C\n12:20 = 6.2 °C\n12:25 = 6.5 °C",
+      "body": "**1　按时刻配对**\n六组读数来自同一天的两个测点。以正午为例，日照处 31.0 °C，树荫下 26.0 °C。$$d_1=31.0-26.0=5.0\\;{}^\\circ\\mathrm C$$**2　求平均温差**\n六组温差合计 35.2 °C，用未取整的总和除以 6。$$\\bar d=\\frac{1}{6}\\sum_{i=1}^6 d_i=\\frac{35.2}{6}\\approx5.87\\;{}^\\circ\\mathrm C$$**3　限定结论**\n示例只有一个观测日。这组数据不能说明全天或其他街道的平均温差。",
+      "parents": [
+        "pair",
+        "formula"
+      ],
+      "refs": [],
+      "fav": true
+    },
+    {
+      "id": "sites",
+      "title": "选定两处路面",
+      "group": "选点采样",
+      "kind": "step",
+      "status": "done",
+      "summary": "选择材质相同的日照点和树荫点。",
+      "result": "两个测点相距 12 m，均为沥青路面。",
+      "next": "同一时刻读取两处路温。",
+      "data": "测点间距 = 12 m\n路面材质 = 沥青",
+      "body": "教学示例。两点在同一条街上，测量角度相同。地表状态和周边环境仍可能有差异。",
+      "parents": [],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "shade",
+      "title": "测量树荫路温",
+      "group": "选点采样",
+      "kind": "experiment",
+      "status": "done",
+      "summary": "每隔 5 分钟记录一次，共测 6 次。",
+      "result": "树荫下的读数从 26.0 升至 27.0 °C。",
+      "next": "与日照点按时刻配对。",
+      "data": "12:00 = 26.0 °C\n12:05 = 26.4 °C\n12:10 = 26.2 °C\n12:15 = 26.5 °C\n12:20 = 26.9 °C\n12:25 = 27.0 °C",
+      "body": "虚构观测。测量对象是路面，不能用作气温。",
+      "parents": [
+        "sites"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "sun",
+      "title": "测量日照路温",
+      "group": "选点采样",
+      "kind": "experiment",
+      "status": "done",
+      "summary": "与树荫点同时读数，保持角度一致。",
+      "result": "日照处的读数从 31.0 升至 33.5 °C。",
+      "next": "与树荫点按时刻配对。",
+      "data": "12:00 = 31.0 °C\n12:05 = 31.9 °C\n12:10 = 32.1 °C\n12:15 = 32.6 °C\n12:20 = 33.1 °C\n12:25 = 33.5 °C",
+      "body": "虚构观测。六个时刻在同一个中午，不能视作六个独立观测日。",
+      "parents": [
+        "sites"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "pair",
+      "title": "配对采样时刻",
+      "group": "数据复核",
+      "kind": "note",
+      "status": "done",
+      "summary": "检查两列读数的时间和单位。",
+      "result": "6 对数据全部匹配，时间间隔为 5 分钟。",
+      "next": "计算每对读数之差。",
+      "data": "有效配对 = 6 对\n缺失记录 = 0 条\n采样间隔 = 5 min",
+      "body": "先按时刻排序，再按时间一一对应。若某一侧缺测，该时刻不参与均值计算。",
+      "parents": [
+        "shade",
+        "sun"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "formula",
+      "title": "确定温差算法",
+      "group": "温差分析",
+      "kind": "proof",
+      "status": "done",
+      "summary": "规定日照处温度减去树荫处温度。",
+      "result": "正值表示树荫下更凉。",
+      "next": "对同一时刻的两次读数做差。",
+      "data": "",
+      "body": "用 $S_i$ 表示日照处路温，$H_i$ 表示树荫处路温。第 $i$ 对温差为$$d_i=S_i-H_i$$在所有 $n$ 个时刻都有配对读数时，平均温差为$$\\bar d=\\frac{1}{n}\\sum_{i=1}^n d_i$$",
+      "parents": [],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "endpoints",
+      "title": "比较首末温差",
+      "group": "温差分析",
+      "kind": "result",
+      "status": "done",
+      "summary": "对比 12:00 和 12:25 的温差。",
+      "result": "末次温差比首次大 1.5 °C。",
+      "next": "检查仪器误差能否解释这项变化。",
+      "data": "12:00 = 5.0 °C\n12:25 = 6.5 °C",
+      "body": "末次减首次，得到 $6.5-5.0=1.5$ °C。中间四个时刻的读数见前置步骤。",
+      "parents": [
+        "delta"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "context",
+      "title": "记录观测条件",
+      "group": "选点采样",
+      "kind": "note",
+      "status": "done",
+      "summary": "注明路面材质、时段和观测天数。",
+      "result": "只覆盖一个中午的 25 分钟。",
+      "next": "给结论写清适用范围。",
+      "data": "观测日 = 1 天\n起止时刻 = 12:00–12:25\n测点 = 2 处",
+      "body": "只有一处树荫点和一处日照点，不能据此消除地点差异。",
+      "parents": [],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "scope",
+      "title": "限定适用范围",
+      "group": "结论与限制",
+      "kind": "note",
+      "status": "done",
+      "summary": "将单次观测与长期规律分开写。",
+      "result": "只描述本次配对读数，保留其他因素的可能影响。",
+      "next": "安排另一日重复测量。",
+      "data": "",
+      "body": "",
+      "parents": [
+        "context"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "instrument",
+      "title": "核对仪器设置",
+      "group": "数据复核",
+      "kind": "note",
+      "status": "done",
+      "summary": "检查温标、读数位数及测量角度。",
+      "result": "两组读数都按摄氏度记录，保留一位小数。",
+      "next": "单独检查仪器偏差。",
+      "data": "读数分辨率 = 0.1 °C\n角度设置 = 一致",
+      "body": "分辨率不等于准确度。即使读数一致，也不能直接证明没有系统误差。",
+      "parents": [],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "control",
+      "title": "同点对照测温",
+      "group": "数据复核",
+      "kind": "experiment",
+      "status": "check",
+      "summary": "让两支温度计同时测量同一处路面。",
+      "result": "",
+      "next": "记录同点差值，再交换两支仪器。",
+      "data": "",
+      "body": "尚未取得同点测量记录。补测时需标明各自的仪器编号和测量顺序。",
+      "parents": [
+        "instrument"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "bias",
+      "title": "估计测温偏差",
+      "group": "数据复核",
+      "kind": "result",
+      "status": "planned",
+      "summary": "用同点测量估计两支仪器的读数差。",
+      "result": "",
+      "next": "等对照读数齐全后计算平均偏差。",
+      "data": "",
+      "body": "",
+      "parents": [
+        "control"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "recheck",
+      "title": "核对变化幅度",
+      "group": "温差分析",
+      "kind": "result",
+      "status": "planned",
+      "summary": "比较首末温差的变化和测量误差。",
+      "result": "",
+      "next": "分别报告变化量与误差范围。",
+      "data": "",
+      "body": "",
+      "parents": [
+        "bias",
+        "endpoints"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "repeat",
+      "title": "换一天复测",
+      "group": "选点采样",
+      "kind": "experiment",
+      "status": "planned",
+      "summary": "在相同时间和地点再测一次。",
+      "result": "",
+      "next": "先按天汇总，再比较不同日期的结果。",
+      "data": "",
+      "body": "",
+      "parents": [
+        "recheck"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "report",
+      "title": "写出研究结论",
+      "group": "结论与限制",
+      "kind": "note",
+      "status": "planned",
+      "summary": "分别说明观测结果、误差和适用范围。",
+      "result": "",
+      "next": "引用读数和对照结果，保留未解决的问题。",
+      "data": "",
+      "body": "",
+      "parents": [
+        "scope",
+        "endpoints",
+        "repeat"
+      ],
+      "refs": [],
+      "fav": false
+    }
+  ],
+  "positions": [
+    [
+      "sites",
+      28,
+      28
+    ],
+    [
+      "shade",
+      336,
+      28
+    ],
+    [
+      "sun",
+      28,
+      266
+    ],
+    [
+      "pair",
+      336,
+      266
+    ],
+    [
+      "formula",
+      644,
+      28
+    ],
+    [
+      "delta",
+      644,
+      266
+    ],
+    [
+      "endpoints",
+      952,
+      266
+    ],
+    [
+      "context",
+      952,
+      28
+    ],
+    [
+      "scope",
+      1260,
+      28
+    ],
+    [
+      "instrument",
+      28,
+      504
+    ],
+    [
+      "control",
+      336,
+      504
+    ],
+    [
+      "bias",
+      644,
+      504
+    ],
+    [
+      "recheck",
+      952,
+      504
+    ],
+    [
+      "repeat",
+      1260,
+      504
+    ],
+    [
+      "report",
+      1260,
+      266
+    ]
+  ],
+  "tasks": [
+    {
+      "node": "control",
+      "title": "补录两支温度计的同点读数",
+      "done": false,
+      "due": ""
+    },
+    {
+      "node": "repeat",
+      "title": "按相同时段安排第二次测量",
+      "done": false,
+      "due": ""
+    },
+    {
+      "node": "pair",
+      "title": "核对两组温度记录的时间戳",
+      "done": true,
+      "due": ""
+    }
+  ]
+}

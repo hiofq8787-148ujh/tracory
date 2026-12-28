@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Research Routes local read-only source, version 1",
+  "description": "A complete UTF-8 snapshot, up to 4 MiB. Keep IDs stable. The app does not execute code or open URLs from this format.",
+  "type": "object",
+  "required": ["format", "items"],
+  "properties": {
+    "$schema": {"type": "string"},
+    "format": {"const": "research-routes.feed/v1"},
+    "name": {"type": "string"},
+    "items": {
+      "type": "array",
+      "maxItems": 500,
+      "items": {"$ref": "#/$defs/item"}
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "id": {
+      "type": "string", "minLength": 1, "maxLength": 1024,
+      "description": "Up to 1024 UTF-8 bytes. The host rejects control characters, surrounding whitespace, duplicate IDs and self-references.",
+      "pattern": "^(?!\\s)(?!.*\\s$)[^\\u0000-\\u001f\\u007f]+$"
+    },
+    "references": {"type": "array", "items": {"$ref": "#/$defs/id"}, "uniqueItems": true, "maxItems": 128},
+    "item": {
+      "type": "object",
+      "required": ["id", "title"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "title": {"type": "string", "minLength": 1, "pattern": "\\S", "description": "The first 190 characters are read."},
+        "text": {"type": "string", "description": "Preview, up to 4800 characters."},
+        "date": {"type": "string", "format": "date-time"},
+        "parents": {"$ref": "#/$defs/references", "description": "Predecessors. Up to 128 parents and references combined."},
+        "refs": {"$ref": "#/$defs/references", "description": "Related material without implied precedence."},
+        "details": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Length limits in the host use UTF-16 code units. All new steps start in the user's inbox.",
+          "properties": {
+            "kind": {"enum": ["step","experiment","code","note","result","proof"]},
+            "body": {"type": "string", "maxLength": 60000},
+            "data": {"type": "string", "maxLength": 24000},
+            "result": {"type": "string", "maxLength": 24000},
+            "next": {"type": "string", "maxLength": 24000}
+          }
+        }
+      }
+    }
+  }
+}

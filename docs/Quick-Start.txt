@@ -1,0 +1,33 @@
+Research Routes · 研究路线
+
+从空白开始
+1. 点「新建项目」，写下你要解决的问题。也可点「打开示例」查看一份虚构的教学项目。
+2. 点「插件」添加自己的资料来源。每个项目可分别连接多个来源，也可以完全离线使用。
+3. 在「资料」勾选需要的内容，点「加入路线」。添加未确认的资料不会把它标为已完成。
+4. 选中步骤，在右侧填写进展、成果、数据、推导和下一步。实线表示前置步骤，虚线表示引用。
+5. 右上角「…」可保存项目副本。分享前请核对步骤里保留的原文和数据。副本不含插件连接、令牌及资料缓存。
+
+连接器
+• GitHub 读取所选仓库和分支。公开仓库可不填写令牌。私有仓库使用该仓库 Contents 只读的细粒度令牌。
+• Notion 只读取已授权的页面和顶层内容。先给内部连接授予读取权限，再在目标页面添加该连接。
+• 本地 Git 需要安装 Git 并选择仓库根目录。Obsidian 请选择笔记库或子文件夹。
+• 第三方工具可用 JSON 接口。在「插件 → 插件接口」保存示例，再用「自定义插件」选择它。
+• 同步只读取资料，默认打开应用后每 30 分钟一次，可在设置中更改。不会拉取、提交、推送或修改笔记。
+• 默认不记住令牌。「记住」使用系统凭据库。断开插件会清理授权和缓存，已加入路线的文字会保留。
+• 本机的项目及缓存是本地文件，不加密。卸载前如要移除凭据，请先在应用中断开连接。
+
+Getting started
+1. Create a blank project, or open the optional fictional example.
+2. Choose sources in Plugins. You can connect several per project or work offline.
+3. Select items in Sources and add them to your map. Review new steps before marking them done.
+4. Add evidence, findings, derivations and follow-up steps. Solid lines indicate prerequisites. Dashed lines indicate references.
+5. Export a project copy using the top-right menu. Review your text and data before sharing. Connections, tokens and source caches stay out of the copy.
+
+Connectors
+• For GitHub, select a repository and branch. Public access needs no token. Use a fine-grained token with read-only Contents access for a private repository.
+• For Notion, create an internal read-only connection and share a specific page with it. The app reads that page and its top-level blocks.
+• Local Git needs a Git installation. For Obsidian choose a vault or a notes folder.
+• Use Plugins → Plugin API to save a sample JSON file, then open it with Custom plugin.
+• Sync is read-only and runs every 30 minutes by default while the app is open. Change the interval in Settings.
+• Tokens are session-only by default. Remembering a token uses the OS credential store. Disconnecting clears the connection and its cache, and keeps text already added to your map.
+• Workspace files are stored locally in plain text. Disconnect sources before uninstalling if you want to remove saved credentials.

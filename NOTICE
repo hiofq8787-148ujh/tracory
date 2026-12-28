@@ -1,0 +1,17 @@
+Research Routes
+Copyright 2026 Research Routes contributors
+
+Original code and documentation are provided under the Apache License, Version 2.0.
+The project does not claim ownership of third-party libraries or trademarks.
+
+The following files include separate licenses for the bundled frontend components.
+  Dagre and Graphlib      ui/vendor/dagre-LICENSE.txt and graphlib-LICENSE.txt
+  JSZip                   ui/vendor/jszip-LICENSE.txt (MIT option)
+  KaTeX and fonts         ui/vendor/katex-LICENSE.txt
+  Lucide                  ui/vendor/lucide-static-LICENSE.txt
+  PptxGenJS               ui/vendor/pptxgenjs-LICENSE.txt
+
+Additional notices for platform dependencies are maintained in docs/third-party.
+The desktop builds include Third Party Notices.txt generated from locked dependencies.
+The offline demo contains a separate Third-Party-Notices.txt for frontend components.
+GitHub, Notion and Obsidian are optional independent services or products.

@@ -1,0 +1,12 @@
+/native/target/
+/native/gen/
+/out/
+/node_modules/
+.DS_Store
+*.log
+.env*
+*.local
+*.pfx
+*.pem
+*.key
+__pycache__/

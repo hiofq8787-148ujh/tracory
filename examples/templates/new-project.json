@@ -1,0 +1,159 @@
+{
+  "format": "research-routes/1",
+  "name": "新课题 · 可填写模板",
+  "goal": "用一句话写清研究对象、比较条件和要回答的问题。所有步骤都可以修改。",
+  "groups": [
+    "研究设计",
+    "收集证据",
+    "核对结论"
+  ],
+  "nodes": [
+    {
+      "id": "question",
+      "title": "提出研究问题",
+      "group": "研究设计",
+      "kind": "step",
+      "status": "planned",
+      "summary": "在摘要里写清要比较什么、为什么比较。",
+      "result": "",
+      "next": "把问题改写成可以检验的一句话。",
+      "data": "",
+      "body": "",
+      "parents": [],
+      "refs": [],
+      "fav": true
+    },
+    {
+      "id": "criteria",
+      "title": "确定判断标准",
+      "group": "研究设计",
+      "kind": "note",
+      "status": "planned",
+      "summary": "写明指标、单位、允许误差和适用条件。",
+      "result": "",
+      "next": "",
+      "data": "",
+      "body": "",
+      "parents": [
+        "question"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "baseline",
+      "title": "记录对照组",
+      "group": "收集证据",
+      "kind": "experiment",
+      "status": "planned",
+      "summary": "说明基准条件、版本和原始记录位置。",
+      "result": "",
+      "next": "",
+      "data": "",
+      "body": "",
+      "parents": [
+        "question"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "candidate",
+      "title": "记录实验组",
+      "group": "收集证据",
+      "kind": "experiment",
+      "status": "planned",
+      "summary": "写清改变了什么、哪些条件保持一致。",
+      "result": "",
+      "next": "",
+      "data": "",
+      "body": "",
+      "parents": [
+        "criteria"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "compare",
+      "title": "比较两组结果",
+      "group": "核对结论",
+      "kind": "result",
+      "status": "planned",
+      "summary": "在数据里逐行填入“名称 = 数值 单位”。",
+      "result": "",
+      "next": "",
+      "data": "",
+      "body": "",
+      "parents": [
+        "baseline",
+        "candidate"
+      ],
+      "refs": [],
+      "fav": false
+    },
+    {
+      "id": "review",
+      "title": "写结论和限制",
+      "group": "核对结论",
+      "kind": "note",
+      "status": "planned",
+      "summary": "区分已确认的结论、证据缺口和下一步。",
+      "result": "",
+      "next": "",
+      "data": "",
+      "body": "",
+      "parents": [
+        "compare"
+      ],
+      "refs": [],
+      "fav": false
+    }
+  ],
+  "positions": [
+    [
+      "question",
+      28,
+      28
+    ],
+    [
+      "criteria",
+      333,
+      28
+    ],
+    [
+      "baseline",
+      28,
+      236
+    ],
+    [
+      "candidate",
+      333,
+      236
+    ],
+    [
+      "compare",
+      181,
+      444
+    ],
+    [
+      "review",
+      516,
+      444
+    ]
+  ],
+  "tasks": [
+    {
+      "node": "question",
+      "title": "先替换项目名称和研究问题",
+      "done": false,
+      "due": ""
+    },
+    {
+      "node": "criteria",
+      "title": "确定对照条件和判据",
+      "done": false,
+      "due": ""
+    }
+  ]
+}
